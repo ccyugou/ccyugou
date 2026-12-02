@@ -1,9 +1,9 @@
-# YOUR PUBLICATION NAME
+# Shuchang Hu
 
 **Independent Researcher** · Natural Language Processing & Clinical Dialogue Systems
 
-**Email** · `your-email@example.com`  
-**ORCID** · `YOUR-ORCID-ID`
+**Email** · `huanyuan4@gmail.com`  
+**ORCID** · `0009-0000-8838-9820`
 
 ## Research
 
@@ -16,4 +16,4 @@ I study how NLP systems can use evidence to maintain reliable, auditable dialogu
 
 The project examines how evidence from individual dialogue turns can support traceable updates to a structured clinical state.
 
-**Project repository** · `YOUR-PROJECT-URL`
+**Project repository** · `https://github.com/ccyugou/evidence-state-distillation`
